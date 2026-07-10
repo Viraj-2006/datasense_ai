@@ -2,11 +2,13 @@
 
 > **Intelligent Data Analysis Platform** — Upload any CSV and get instant AI-powered insights, interactive charts, anomaly detection, trend predictions, and downloadable PDF reports.
 
+🌐 **Live Demo:** [datasense-ai-v0ou.onrender.com](https://datasense-ai-v0ou.onrender.com)
+
 ![Python](https://img.shields.io/badge/Python-3.11-blue?style=flat-square&logo=python)
 ![Flask](https://img.shields.io/badge/Flask-3.1-black?style=flat-square&logo=flask)
 ![Groq](https://img.shields.io/badge/AI-Groq%20%2B%20Llama%203.3-orange?style=flat-square)
 ![Plotly](https://img.shields.io/badge/Charts-Plotly-purple?style=flat-square)
-
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-brightgreen?style=flat-square)](https://datasense-ai-v0ou.onrender.com)
 ---
 
 ## ✨ Features

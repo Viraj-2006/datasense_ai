@@ -5,4 +5,3 @@ flask_session/
 __pycache__/
 *.pyc
 *.csv
-static/screenshots/
